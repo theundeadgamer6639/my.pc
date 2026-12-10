@@ -1,0 +1,18 @@
+{
+  "name": "Ubuntu Cloud Desktop",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu-24.04",
+  "features": {
+    "ghcr.io/devcontainers/features/desktop-lite:1": {
+      "version": "latest",
+      "password": "noPassword",
+      "webPort": "6080"
+    }
+  },
+  "forwardPorts": [6080],
+  "portsAttributes": {
+    "6080": {
+      "label": "Ubuntu Desktop (noVNC)",
+      "onAutoForward": "openBrowser"
+    }
+  }
+}
